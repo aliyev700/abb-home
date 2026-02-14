@@ -1,0 +1,14 @@
+[
+  {
+    "page": "home",
+    "locale": "en",
+    "title": "Welcome to ABB Home",
+    "description": "Smart solutions for your home"
+  },
+  {
+    "page": "home",
+    "locale": "ru",
+    "title": "Добро пожаловать в ABB Home",
+    "description": "Умные решения для вашего дома"
+  }
+]
